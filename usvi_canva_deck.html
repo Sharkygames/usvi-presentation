@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The U.S. Virgin Islands Presentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for a clean, professional slide deck look */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; 
+            overflow: hidden; 
+        }
+        .slide-container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smooth cubic transition */
+        }
+        .slide {
+            flex: 0 0 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 4rem 8rem;
+            position: relative;
+            background-color: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .slide-content {
+            width: 100%;
+            max-width: 1400px;
+            height: 80%; /* Leave space for headers/footers */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .main-header {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #0d47a1; /* Deep Blue */
+            margin-bottom: 1.5rem;
+        }
+        .slide-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1565c0; /* Medium Blue */
+            margin-bottom: 2rem;
+            border-bottom: 4px solid #42a5f5;
+            padding-bottom: 0.5rem;
+        }
+        .list-item {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: #374151;
+            line-height: 1.5;
+            list-style-type: none; /* Removed default list style */
+        }
+        .list-item::before {
+            content: "✦";
+            margin-right: 1rem;
+            color: #ffb300; /* Yellow Accent */
+            font-weight: 600;
+        }
+        .navigation-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #1565c0;
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: background-color 0.3s, transform 0.1s;
+            z-index: 10;
+        }
+        .navigation-button:hover {
+            background-color: #0d47a1;
+            transform: translateY(-50%) scale(1.05);
+        }
+        #prev-button { left: 1rem; }
+        #next-button { right: 1rem; }
+
+        .data-box {
+            background-color: #e3f2fd; /* Light Blue BG */
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .data-box h3 {
+            font-weight: 600;
+            color: #0d47a1;
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .slide {
+                padding: 2rem 1rem;
+            }
+            .slide-content {
+                height: 90%;
+            }
+            .main-header {
+                font-size: 2rem;
+            }
+            .slide-title {
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+            }
+            .list-item {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="slide-container" class="slide-container">
+
+        <!-- Slide 1: Title & Status -->
+        <div class="slide" data-title="Title & Governance">
+            <div class="slide-content text-center">
+                <h1 class="main-header">The U.S. Virgin Islands</h1>
+                <h2 class="text-3xl font-light text-gray-700 mb-12">Paradise & Progress</h2>
+                <div class="grid grid-cols-2 gap-8 text-left max-w-4xl mx-auto">
+                    <div class="data-box">
+                        <h3>Official Status</h3>
+                        <p class="text-xl font-bold text-gray-800">Organized, unincorporated U.S. Territory</p>
+                    </div>
+                    <div class="data-box">
+                        <h3>Capital & Major Islands</h3>
+                        <p class="text-xl font-bold text-gray-800">Charlotte Amalie (St. Thomas), St. Croix, St. John</p>
+                    </div>
+                </div>
+                <div class="mt-12 w-full max-w-5xl mx-auto image-placeholder bg-blue-100 h-64 flex items-center justify-center rounded-xl">
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Population Snapshot -->
+        <div class="slide" data-title="Population Snapshot">
+            <div class="slide-content">
+                <h2 class="slide-title">Population Snapshot</h2>
+                <div class="grid grid-cols-4 gap-8 mt-12 text-center">
+                    <div class="data-box bg-purple-100">
+                        <p class="text-5xl font-extrabold text-purple-700">87,146</p>
+                        <h3>Total Population (2020)</h3>
+                    </div>
+                    <div class="data-box bg-purple-100">
+                        <p class="text-5xl font-extrabold text-purple-700">634</p>
+                        <h3>Density (per sq mi)</h3>
+                    </div>
+                    <div class="data-box bg-purple-50 col-span-2 text-left">
+                        <h3 class="text-2xl font-semibold mb-3">Urban vs. Rural</h3>
+                        <div class="flex justify-around">
+                            <p class="text-4xl font-bold text-indigo-700">Urban: 95.2%</p>
+                            <p class="text-4xl font-bold text-indigo-700">Rural: 4.8%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Demographics & Culture -->
+        <div class="slide" data-title="Demographics & Culture">
+            <div class="slide-content">
+                <h2 class="slide-title">Demographics & Culture</h2>
+                <div class="grid grid-cols-3 gap-8 mt-8">
+                    <div class="data-box bg-green-50">
+                        <h3 class="text-2xl text-green-800">Ethnic Makeup (Top 3)</h3>
+                        <ul class="text-left mt-4">
+                            <li class="list-item !before:content-['1.']">Black/African American (71.4%)</li>
+                            <li class="list-item !before:content-['2.']">Hispanic/Latino (17.4%)</li>
+                            <li class="list-item !before:content-['3.']">White (10.9%)</li>
+                        </ul>
+                    </div>
+                    <div class="data-box bg-yellow-50">
+                        <h3 class="text-2xl text-yellow-800">Top 3 Languages</h3>
+                        <ul class="text-left mt-4">
+                            <li class="list-item !before:content-['1.']">English (Official)</li>
+                            <li class="list-item !before:content-['2.']">Virgin Islands Creole English</li>
+                            <li class="list-item !before:content-['3.']">Spanish</li>
+                        </ul>
+                    </div>
+                    <div class="data-box bg-red-50">
+                        <h3 class="text-2xl text-red-800">Top 3 Religions</h3>
+                        <ul class="text-left mt-4">
+                            <li class="list-item !before:content-['1.']">Protestant (Various)</li>
+                            <li class="list-item !before:content-['2.']">Roman Catholic</li>
+                            <li class="list-item !before:content-['3.']">Other Christian/None</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Economic Health -->
+        <div class="slide" data-title="Economic Health">
+            <div class="slide-content flex items-center gap-12">
+                <div class="flex-1">
+                    <h2 class="slide-title">Economic Health</h2>
+                    <ul class="mt-6">
+                        <li class="list-item">GDP (2022):approx-$4.3$ billion (Rank: N/A)</li>
+                        <li class="list-item">Per Capita Income (2022 est.):approx-$26,200$ (Rank: Low vs. U.S. states)</li>
+                    </ul>
+                </div>
+                <div class="flex-1 data-box bg-teal-100 p-8">
+                    <h3 class="text-3xl text-teal-800 mb-4">Important Industries</h3>
+                    <ul class="text-left">
+                        <li class="list-item !before:content-['🏖️']">Tourism (Primary Driver)</li>
+                        <li class="list-item !before:content-['🛍️']">Trade (Duty-Free Shopping)</li>
+                        <li class="list-item !before:content-['⚙️']">Services</li>
+                        <li class="list-item !before:content-['🥃']">Rum Distilling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Social Challenges -->
+        <div class="slide" data-title="Social Challenges">
+            <div class="slide-content text-center">
+                <h2 class="slide-title">Social Challenges</h2>
+                <div class="grid grid-cols-2 gap-12 mt-12">
+                    <div class="data-box bg-pink-100">
+                        <p class="text-6xl font-extrabold text-pink-700">25.5%</p>
+                        <h3 class="text-2xl text-pink-800 mt-2">Poverty Level (2022 est.)</h3>
+                        <p class="text-lg text-pink-600">(High Rank vs. U.S. states)</p>
+                    </div>
+                    <div class="data-box bg-pink-100">
+                        <h3 class="text-3xl text-pink-800 mb-4">Crime Rate</h3>
+                        <p class="text-xl mt-2 text-pink-800">Reports high rates of violent crime.</p>
+                        <p class="text-lg text-pink-600">(Crime Rank: N/A vs. U.S. states)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Education Metrics -->
+        <div class="slide" data-title="Education Metrics">
+            <div class="slide-content flex items-center gap-12">
+                <div class="flex-1">
+                    <h2 class="slide-title">Education Metrics</h2>
+                    <ul>
+                        <li class="list-item">High School Graduation Rate (2021):approx 92.5%</li>
+                        <li class="list-item">Literacy Rate: Generally very high</li>
+                        <li class="list-item">ACT/SAT Scores: Tracked locally (Rank: N/A)</li>
+                    </ul>
+                </div>
+                <div class="flex-1 data-box bg-indigo-100 p-8">
+                    <h3 class="text-3xl text-indigo-800 mb-4">Top 3 Colleges</h3>
+                    <ol class="list-decimal pl-6 text-left">
+                        <li class="list-item !before:content-['1.'] !text-xl">University of the Virgin Islands (UVI)</li>
+                        <li class="list-item !before:content-['2.'] !text-xl">Strayer University</li>
+                        <li class="list-item !before:content-['3.'] !text-xl">VI Board of Career & Technical Education (VIBCTE)</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Landforms & Water -->
+        <div class="slide" data-title="Landforms & Water">
+            <div class="slide-content flex items-start gap-12">
+                <div class="flex-1">
+                    <h2 class="slide-title">Landforms & Water</h2>
+                    <h3 class="text-2xl font-semibold text-gray-700 mb-4">Key Features</h3>
+                    <ul class="mt-4">
+                        <li class="list-item !before:content-['⛰️']">Two Major Landforms: Steep, Volcanic Ridges and Coastal Plains.</li>
+                        <li class="list-item !before:content-['🌊']">Two Major Bodies of Water: Caribbean Sea and Atlantic Ocean.</li>
+                        <li class="list-item !before:content-['💧']">No major rivers or lakes; water is obtained via desalinization and cisterns.</li>
+                    </ul>
+                </div>
+                <div class="flex-1 image-placeholder h-full bg-orange-100 flex items-center justify-center rounded-xl">
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Climate & Resources -->
+        <div class="slide" data-title="Climate & Resources">
+            <div class="slide-content flex items-center gap-12">
+                <div class="flex-1 data-box bg-blue-100 p-8">
+                    <h3 class="text-3xl text-blue-800 mb-4">Climate & Vegetation</h3>
+                    <ul>
+                        <li class="list-item !before:content-['☀️']">Tropical savanna climate (Aw).</li>
+                        <li class="list-item !before:content-['🌴']">Tropical dry forest, coastal mangroves, palms.</li>
+                        <li class="list-item !before:content-['☔']">Warm year-round; features a wet (hurricane) season.</li>
+                    </ul>
+                </div>
+                <div class="flex-1 data-box bg-yellow-100 p-8">
+                    <h3 class="text-3xl text-yellow-800 mb-4">Top 3 Natural Resources</h3>
+                    <ol class="list-decimal pl-6 text-left">
+                        <li class="list-item !before:content-['1.'] !text-xl">Tourism/Beaches & Coral Reefs</li>
+                        <li class="list-item !before:content-['2.'] !text-xl">Fisheries (Seafood)</li>
+                        <li class="list-item !before:content-['3.'] !text-xl">Aggregate & Sand (Construction)</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Agriculture & Food -->
+        <div class="slide" data-title="Agriculture & Regional Food">
+            <div class="slide-content flex items-start gap-12">
+                <div class="flex-1 data-box bg-lime-100 p-8">
+                    <h3 class="text-3xl text-lime-800 mb-4">Top 3 Agricultural Products</h3>
+                    <p class="text-lg italic mb-4 text-gray-700">Agriculture is small scale, mostly for local use.</p>
+                    <ol class="list-decimal pl-6 text-left">
+                        <li class="list-item !before:content-['1.'] !text-xl">Livestock/Poultry</li>
+                        <li class="list-item !before:content-['2.'] !text-xl">Sorghum</li>
+                        <li class="list-item !before:content-['3.'] !text-xl">Tropical Fruits and Vegetables</li>
+                    </ol>
+                </div>
+                <div class="flex-1 data-box bg-brown-100 p-8">
+                    <h3 class="text-3xl text-brown-800 mb-4">Regional Foods</h3>
+                    <ul class="text-left">
+                        <li class="list-item !before:content-['🍲']">Fungi: Cornmeal porridge with boiled fish.</li>
+                        <li class="list-item !before:content-['🥣']">Callaloo: Soup (taro leaves, okra, seafood/meat).</li>
+                        <li class="list-item !before:content-['🐟']">Saltfish: Dried, salted cod.</li>
+                    </ul>
+                    <div class="image-placeholder h-24 mt-4 bg-gray-200 rounded-lg flex items-center justify-center">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Tourism & Famous Faces -->
+        <div class="slide" data-title="Tourism & Famous Faces">
+            <div class="slide-content flex items-start gap-12">
+                <div class="flex-1 data-box bg-pink-100 p-8">
+                    <h3 class="text-3xl text-pink-800 mb-4">Top Tourist Attractions</h3>
+                    <ol class="list-decimal pl-6 text-left">
+                        <li class="list-item !before:content-['1.'] !text-xl">Virgin Islands National Park (St. John)</li>
+                        <li class="list-item !before:content-['2.'] !text-xl">Magens Bay (St. Thomas)</li>
+                        <li class="list-item !before:content-['3.'] !text-xl">Buck Island Reef National Monument (St. Croix)</li>
+                    </ol>
+                    <div class="image-placeholder h-32 mt-4 bg-pink-200 rounded-lg flex items-center justify-center">
+                        
+                    </div>
+                </div>
+                <div class="flex-1 data-box bg-purple-100 p-8">
+                    <h3 class="text-3xl text-purple-800 mb-4">Famous People</h3>
+                    <ul>
+                        <li class="list-item !before:content-['🏀']">Tim Duncan (St. Croix): NBA Hall of Famer (5x Champion).</li>
+                        <li class="list-item !before:content-['📸']">Hannah Davis (St. Thomas): Model and TV host.</li>
+                    </ul>
+                    <div class="image-placeholder h-32 mt-4 bg-purple-200 rounded-lg flex items-center justify-center">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Major Issue & Solutions -->
+        <div class="slide" data-title="Major Issue & Solutions">
+            <div class="slide-content flex items-center gap-12">
+                <div class="flex-1">
+                    <h2 class="slide-title !text-red-600">Major Issue: Fragile Infrastructure</h2>
+                    <div class="data-box bg-red-50 p-6 mt-6">
+                        <h3 class="text-2xl text-red-800 mb-3">Cause(s)</h3>
+                        <ol class="list-decimal pl-6 text-left">
+                            <li class="list-item !before:content-['1.'] !text-lg">Severe damage from Hurricanes (Irma/Maria).</li>
+                            <li class="list-item !before:content-['2.'] !text-lg">High dependency on expensive, imported diesel fuel.</li>
+                            <li class="list-item !before:content-['3.'] !text-lg">Decades of insufficient capital investment.</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="flex-1 data-box bg-green-50 p-6">
+                    <h3 class="text-3xl text-green-800 mb-4">Possible Solutions</h3>
+                    <ul class="text-left">
+                        <li class="list-item !before:content-['☀️']">Renewable Energy: Deploy solar/wind to reduce fuel costs.</li>
+                        <li class="list-item !before:content-['🏗️']">Grid Hardening: Move key power lines underground.</li>
+                        <li class="list-item !before:content-['⚡']">Microgrids: Implement localized power systems for resiliency.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Fun Facts & Personal Take -->
+        <div class="slide" data-title="Fun Facts & Personal Take">
+            <div class="slide-content flex items-center gap-12">
+                <div class="flex-1 data-box bg-teal-100 p-8">
+                    <h3 class="text-3xl text-teal-800 mb-4">Fun Facts</h3>
+                    <ul>
+                        <li class="list-item !before:content-['🚗']">They drive on the left (U.S. territory exception).</li>
+                        <li class="list-item !before:content-['💵']">Purchased from Denmark in 1917 for $25 million.</li>
+                    </ul>
+                </div>
+                <div class="flex-1 data-box bg-blue-100 p-8">
+                    <h3 class="text-3xl text-blue-800 mb-4">Personal Reflection</h3>
+                    <p class="text-xl my-2 font-semibold">Vacation is ideal due to unmatched beauty (beaches, sailing).</p>
+                    <p class="text-xl my-2 font-semibold">Living presents hallenges (high cost, hurricane risk).</p>
+                    <p class="text-lg font-bold mt-4 text-blue-700">Most Important: Balancing tourism with critical infrastructure needs.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: The Five Essentials -->
+        <div class="slide" data-title="The Five Essentials">
+            <div class="slide-content text-center">
+                <h2 class="slide-title">The Five Essential Things to Know</h2>
+                <ol class="list-decimal pl-12 text-center mt-8 inline-block">
+                    <li class="list-item !text-2xl !mb-4 !before:content-['1.']">It is a U.S. Territory.</li>
+                    <li class="list-item !text-2xl !mb-4 !before:content-['2.']">The Main Islands are St. Thomas, St. John, and St. Croix.</li>
+                    <li class="list-item !text-2xl !mb-4 !before:content-['3.']">Tourism is the Primary Economic Driver.</li>
+                    <li class="list-item !text-2xl !mb-4 !before:content-['4.']">They Drive on the Left.</li>
+                    <li class="list-item !text-2xl !mb-4 !before:content-['5.']">It has a High Cost of Living.</li>
+                </ol>
+                <div class="flex justify-center mt-8">
+                    <div class="image-placeholder w-1/3 h-40 mx-4 bg-gray-200 rounded-lg flex items-center justify-center">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Navigation Buttons -->
+    <button id="prev-button" class="navigation-button">&#9664;</button>
+    <button id="next-button" class="navigation-button">&#9654;</button>
+
+    <!-- Slide Logic -->
+    <script>
+        const slideContainer = document.getElementById('slide-container');
+        const slides = document.querySelectorAll('.slide');
+        const prevButton = document.getElementById('prev-button');
+        const nextButton = document.getElementById('next-button');
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+
+        function updateSlidePosition() {
+            slideContainer.style.transform = `translateX(-${currentSlide * 100}vw)`;
+            // Update button visibility/state
+            prevButton.disabled = currentSlide === 0;
+            nextButton.disabled = currentSlide === totalSlides - 1;
+            prevButton.style.opacity = currentSlide === 0 ? '0.3' : '1';
+            nextButton.style.opacity = currentSlide === totalSlides - 1 ? '0.3' : '1';
+        }
+
+        function goToSlide(index) {
+            if (index >= 0 && index < totalSlides) {
+                currentSlide = index;
+                updateSlidePosition();
+            }
+        }
+
+        // Event Listeners for buttons
+        nextButton.addEventListener('click', () => goToSlide(currentSlide + 1));
+        prevButton.addEventListener('click', () => goToSlide(currentSlide - 1));
+
+        // Keyboard navigation (Arrow keys)
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'ArrowRight' || event.key === ' ') {
+                goToSlide(currentSlide + 1);
+            } else if (event.key === 'ArrowLeft') {
+                goToSlide(currentSlide - 1);
+            }
+        });
+
+        // Initialize position
+        updateSlidePosition();
+    </script>
+</body>
+</html>
